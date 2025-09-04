@@ -106,6 +106,12 @@
         app:layout_constraintEnd_toEndOf="parent">
 
 
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/_9b31930_60a0_4253_b3dc_21f369fec25c" />
+
     </FrameLayout>
 
     <!-- Lista inferior -->
@@ -123,35 +129,46 @@
         app:layout_constraintBottom_toBottomOf="parent">
 
         <!-- Fila 1 -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingTop="6dp"
-            android:paddingBottom="6dp">
-
-
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="12dp"
-                android:text="Comida Rápida"
-                android:textColor="#FFFFFF" />
-        </LinearLayout>
 
         <!-- Fila 2 -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+
+
+            <ImageView
+                android:id="@+id/imageView4"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:src="@drawable/icons8_hamburguesa_50" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:text="Comida Rápida"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
             android:orientation="horizontal"
             android:gravity="center_vertical"
             android:paddingTop="6dp"
             android:paddingBottom="6dp">
 
 
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="wrap_content"
+                android:layout_height="29dp"
+                android:src="@drawable/icons8_trabajo_48" />
 
             <TextView
                 android:layout_width="0dp"
@@ -172,6 +189,11 @@
             android:paddingBottom="6dp">
 
 
+            <ImageView
+                android:id="@+id/imageView5"
+                android:layout_width="wrap_content"
+                android:layout_height="29dp"
+                android:src="@drawable/icons8_cami_n_interestatal_48" />
 
             <TextView
                 android:layout_width="0dp"
