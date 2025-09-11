@@ -6,7 +6,7 @@
     android:background="#FFFFFF"
     android:padding="16dp">
 
-    <!-- Título (más abajo con marginTop mayor) -->
+    <!-- Título -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="47dp"
@@ -81,13 +81,39 @@
         android:textStyle="bold"
         android:layout_marginBottom="10dp"/>
 
-    <!-- ListView limitado solo a 3 o 4 ítems -->
     <ListView
         android:id="@+id/listMovimientos"
         android:layout_width="match_parent"
         android:layout_height="210dp"
         android:divider="@android:color/darker_gray"
         android:dividerHeight="1dp" />
+
+    <!-- Botones nuevos al final -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnVerLibros"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ver Libros"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2196F3"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/btnVerPorcentaje"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ver Porcentaje"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF9800"/>
+    </LinearLayout>
+
 </LinearLayout>
-
-

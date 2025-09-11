@@ -2,6 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     package="com.example.financiazzz">
+
     <!-- Permisos opcionales -->
     <uses-permission android:name="android.permission.INTERNET" />
 
@@ -16,16 +17,30 @@
         android:theme="@style/Theme.Financiazzz"
         tools:targetApi="31">
 
-        <!-- Actividad launcher principal -->
+        <!-- Actividad Dashboard (launcher principal) -->
         <activity
-            android:name=".registrar"
+            android:name=".Dashboard"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-    </application>
 
+        <!-- Actividad Books -->
+        <activity
+            android:name=".Books"
+            android:exported="true" />
+
+        <!-- Actividad Porcentaje -->
+        <activity
+            android:name=".Porcentaje"
+            android:exported="true" />
+
+        <!-- Actividad MenuPrincipal (opcional) -->
+        <activity
+            android:name=".MenuPrincipal"
+            android:exported="false" />
+
+    </application>
 </manifest>
